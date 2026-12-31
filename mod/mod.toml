@@ -1,0 +1,7 @@
+name = "Carry Dismembered Ped"
+version = "1.0.0"
+author = "TG-guy (PengVIn port by swackamole)"
+description = "Pick up and carry dismembered bodies with the game's own prompt and animations."
+library = "libcarry_dismembered_ped.so"
+abi = "1.1"
+enabled = false
